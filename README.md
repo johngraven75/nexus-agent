@@ -2,10 +2,10 @@
 
 > Autonomous Software Engineering AI Platform for Windows
 
-[![Version](https://img.shields.io/badge/version-3.2.0-6c63ff?style=flat-square)](https://github.com/johngraven75/nexus-agent/releases)
+[![Version](https://img.shields.io/badge/version-3.0.0-6c63ff?style=flat-square)](https://github.com/johngraven75/nexus-agent/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square&logo=windows)](https://github.com/johngraven75/nexus-agent/releases)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
-[![Electron](https://img.shields.io/badge/Electron-27-47848F?style=flat-square&logo=electron)](https://electronjs.org)
+[![Electron](https://img.shields.io/badge/Electron-44-47848F?style=flat-square&logo=electron)](https://electronjs.org)
 [![Free Tier](https://img.shields.io/badge/free%20tier-OpenRouter%20%7C%20HuggingFace%20%7C%20Ollama-4ade80?style=flat-square)](docs/FREE_TIER.md)
 
 A fully autonomous software engineering AI harness. Build complete, production-ready software from a description — code, tests, configs, Docker, CI/CD and all. Runs on 11 AI providers including fully free tiers with multimodal and uncensored model support.
@@ -67,21 +67,27 @@ Installs Git, Node.js, Python, Docker, CUDA, Ollama, and 20+ tools automatically
 
 ## 🚀 Quick Start
 
-### Option 1 — No install needed (zero config)
+### Option 1 — Run from source (zero config)
 ```
-1. Download Nexus-Agent-v3.2-Windows-x64.zip from Releases
-2. Extract anywhere
-3. Run win-unpacked\Nexus Agent.exe
-4. App auto-detects HuggingFace serverless (no key needed)
-5. Start typing
+1. Clone this repository and run `npm install` (see Development below)
+2. Run `npm start`
+3. App auto-detects HuggingFace serverless (no key needed)
+4. Start typing
 ```
 
-### Option 2 — Install with shortcuts
+### Option 2 — Build the Windows zip, then install with shortcuts
 ```
-1. Extract the zip
-2. Double-click INSTALL.bat
-3. Desktop shortcut created automatically
+1. Run `npm run build` — produces the app zip under `dist\`
+2. Extract the zip
+3. Double-click INSTALL.bat (in this repository's `releases\` folder)
+4. Desktop shortcut created automatically
 ```
+
+> **Release status:** No GitHub release is currently published for this
+> repository — the Releases page is empty. A v3.2.2 release build was
+> triggered from this tree on 2026-09-23 but no release was published, and
+> `package.json` remains at version **3.0.0**, which is the version the
+> badge above reports. Build from source using the Development section.
 
 ### Option 3 — Get a free API key (best quality)
 ```
